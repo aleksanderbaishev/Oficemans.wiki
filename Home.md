@@ -1,6 +1,6 @@
 Welcome to the Oficemans wiki!
 # Usecase
-![Usecase](https://github.com/aleksanderbaishev/Oficemans/assets/158577999/239f5b11-7ed0-40d4-8d61-08d49de72033)
+
 
 # Диаграмма классов
 Для Сервера
